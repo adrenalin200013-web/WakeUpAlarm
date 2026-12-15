@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Разбуди меня</string>
+
+    <!-- Экран 1 -->
+    <string name="screen1_title">Доброй ночи!</string>
+    <string name="screen1_subtitle">Пора настроить будильник на завтра</string>
+    <string name="btn_continue">Продолжить</string>
+
+    <!-- Экран 2 -->
+    <string name="screen2_title">Во сколько тебя разбудить?</string>
+    <string name="initial_alarm_text">Любимый, разбуди меня в: </string>
+    <string name="input_hint">Допиши время или пожелание…</string>
+    <string name="btn_next">Далее</string>
+
+    <!-- Экран 3 -->
+    <string name="screen3_message">Будильник скопирован в буфер обмена, отправьте любимому</string>
+    <string name="btn_open_telegram">Далее</string>
+
+    <!-- Настройки перехода и уведомлений -->
+    <string name="telegram_chat_url">https://t.me/m8999730</string>
+    <string name="clipboard_label">Сообщение будильника</string>
+    <string name="telegram_not_installed">Приложение Telegram не установлено</string>
+</resources>
